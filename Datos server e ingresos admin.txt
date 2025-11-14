@@ -1,0 +1,9 @@
+npm install
+node server.js
+o hacé doble clic en iniciar_comedor.bat.
+
+Abrí en el navegador:
+
+http://localhost:3000 → registro público
+
+http://localhost:3000/admin → panel admin (contraseña: Grimoldi25) — botón para descargar tickets_comedor.xlsx
